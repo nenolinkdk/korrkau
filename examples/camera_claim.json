@@ -1,0 +1,36 @@
+{
+  "document_id": "demo-camera-001",
+  "language": "da",
+  "source_uri": null,
+  "published_at": null,
+  "event_time": null,
+  "retrieved_at": null,
+  "text": "Kommuner med flere overvågningskameraer har mere kriminalitet. Derfor medfører overvågningskameraer øget kriminalitet.",
+  "claims": [
+    {
+      "id": "c1",
+      "quote": "Kommuner med flere overvågningskameraer har mere kriminalitet.",
+      "claim_type": "statistical",
+      "fact_status": "not_checked",
+      "evidence_ids": []
+    },
+    {
+      "id": "c2",
+      "quote": "Derfor medfører overvågningskameraer øget kriminalitet.",
+      "claim_type": "causal",
+      "fact_status": "not_checked",
+      "evidence_ids": []
+    }
+  ],
+  "relations": [
+    {
+      "from_id": "c1",
+      "to_id": "c2",
+      "relation_type": "proposes_causes",
+      "status": "undetermined",
+      "review_notes": "Korrelation (hvis verificeret) er utilstrækkelig som kausalt belæg; mulig omvendt kausalitet og confounding."
+    }
+  ],
+  "evidence": [],
+  "runs": []
+}
